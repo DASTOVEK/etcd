@@ -1,0 +1,13 @@
+name: etcd
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/398661ac-05fb-4a89-bfb8-dca7ef142f04
+description: Distributed reliable key-value store for the most critical data of a distributed system
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
